@@ -1,0 +1,89 @@
+{
+  "name": "Real Estate Dashboard Theme",
+  "dataColors": [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#7F7F7F"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#333333",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "general": [
+          {
+            "responsive": true
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "color": { "solid": { "color": "#333333" } }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E0E0E0" } },
+            "radius": 8
+          }
+        ],
+        "shadow": [
+          {
+            "show": true,
+            "position": "Outer",
+            "preset": "Bottom"
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "shadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "categoryLabel": [
+          {
+            "fontSize": 12,
+            "color": { "solid": { "color": "#666666" } }
+          }
+        ],
+        "callout": [
+          {
+            "fontSize": 40
+          }
+        ]
+      }
+    }
+  }
+}
